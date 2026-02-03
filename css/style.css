@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: white;
+}
+.side_bar {
+  width: 290px;
+  background-color: #5d9de1;
+  height: 8 5vh;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.navbar h2 {
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 2px solid grey;
+}
+
+.navbar a {
+  padding: 15px 20px;
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+.main {
+  flex: 1;
+  display: flex;
+  height: 90vh;
+}
+.Dashboard {
+  display: flex;
+  flex-direction: column;
+}
+.main h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #111827;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+  margin-left: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.card h3 {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.card p {
+  color: #111827;
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+.welcome {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.welcome h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.welcome p {
+  color: #6b7280;
+  /* line-height: 1.6; */
+  
+}
+img {
+  position: relative;
+  top: 50px;
+  width: 40%;
+  height: 300px;
+  border-radius: 20px 20px;
+}
+button {
+  background: none;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  left: 30px;
+  position: absolute;
+  top: 90%;
+  border: none;
+}
+
+footer {
+  background-color: #5d9de1;
+  border: 5px solid black;
+  font-size: 12px;
+  height: 10vh;
+  width: 100vw;
+  padding-left: 100px;
+  padding-top: 20px;
+}
+
+.slider {
+  width: 950px;
+  height: 350px;
+  margin-left: 70px;
+  position: relative;
+  text-align: center;
+}
+
+.slider img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.Prev_btn {
+  position: fixed;
+  top: 60%;
+  left: 25%;
+  width: 50px;
+  background-color: #5d9de1;
+  padding: 5px;
+}
+
+.Next_btn {
+  position: fixed;
+  top: 60%;
+  left: 82%;
+  top: 60%;
+
+  width: 50px;
+  background-color: #5d9de1;
+}
+.main h2{
+  padding-left: 20px;
+  padding-top: 10px;
+}
+.Dashboard{
+  margin: 20px;
+}
